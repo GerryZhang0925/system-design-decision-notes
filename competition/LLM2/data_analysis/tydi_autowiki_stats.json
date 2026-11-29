@@ -1,0 +1,315 @@
+{
+  "tydi_japanese_primary": {
+    "name": "TyDi_JA_primary_answerable_sample",
+    "n": 2654,
+    "pct_with_answer": 100.0,
+    "pct_yes_no": 21.9,
+    "q_len_median": 17.0,
+    "q_len_mean": 17.8,
+    "a_len_median": 5.0,
+    "a_len_mean": 9.0,
+    "pct_a_le5": 53.6,
+    "pct_a_le15": 88.4,
+    "pct_a_ge40": 2.9,
+    "pct_a_ge80": 0.7,
+    "top_answers": [
+      [
+        "YES",
+        484
+      ],
+      [
+        "NO",
+        97
+      ],
+      [
+        "アメリカ合衆国",
+        10
+      ],
+      [
+        "イギリス",
+        7
+      ],
+      [
+        "1922年",
+        7
+      ],
+      [
+        "1990年",
+        7
+      ],
+      [
+        "キリスト教",
+        7
+      ],
+      [
+        "ドイツ",
+        4
+      ],
+      [
+        "ペトロ",
+        4
+      ],
+      [
+        "1960年",
+        4
+      ],
+      [
+        "1982年",
+        4
+      ],
+      [
+        "ストックホルム",
+        4
+      ]
+    ],
+    "sample": [
+      {
+        "q": "“ダン” ダニエル・ジャドソン・キャラハンの出身はどこ",
+        "answers": [
+          "カリフォルニア州サンフランシスコ"
+        ],
+        "title": "ダニエル・J・キャラハン",
+        "null": false,
+        "passage_idx": [
+          1
+        ]
+      },
+      {
+        "q": "サー・マイケル・フィリップ・ジャガーの出身は？",
+        "answers": [
+          "ケント州ダートフォード"
+        ],
+        "title": "ミック・ジャガー",
+        "null": false,
+        "passage_idx": [
+          3
+        ]
+      },
+      {
+        "q": "ラオス王国の王族の名前はなんですか？",
+        "answers": [
+          "ラーオ族"
+        ],
+        "title": "ラオス",
+        "null": false,
+        "passage_idx": [
+          6
+        ]
+      },
+      {
+        "q": "日本テレビ系列『ZIP!』の初代の司会は誰ですか？",
+        "answers": [
+          "桝太一（日本テレビアナウンサー）と関根麻里"
+        ],
+        "title": "ZIP!",
+        "null": false,
+        "passage_idx": [
+          4
+        ]
+      },
+      {
+        "q": "西村眞悟弁護士法違反事件で西村が受けた罰則は何？",
+        "answers": [
+          "懲役2年・執行猶予5年"
+        ],
+        "title": "西村眞悟弁護士法違反事件",
+        "null": false,
+        "passage_idx": [
+          18
+        ]
+      },
+      {
+        "q": "ミンデン＝リュベッケ郡で最古の風車は何？",
+        "answers": [
+          "ラーデン＝ヴェーエのボック風車"
+        ],
+        "title": "ラーデン",
+        "null": false,
+        "passage_idx": [
+          43
+        ]
+      },
+      {
+        "q": "森上亜希子の出身はどこ",
+        "answers": [
+          "大阪市"
+        ],
+        "title": "森上亜希子",
+        "null": false,
+        "passage_idx": [
+          0
+        ]
+      },
+      {
+        "q": "相模原線が開通したのはいつ",
+        "answers": [
+          "1916年"
+        ],
+        "title": "京王相模原線",
+        "null": false,
+        "passage_idx": [
+          9
+        ]
+      }
+    ],
+    "ja_seen_in_stream": 7728,
+    "null_among_ja_seen_approx": 65.7,
+    "est_ja_train_total_if_9pct": 15022,
+    "note": "Primary task; Japanese only; minimal span or YES/NO; full download ~GB mixed langs",
+    "pct_q_has_particle_ha": 99.7
+  },
+  "auto_wiki_qa": {
+    "name": "auto_wiki_qa_sample5k",
+    "n": 5000,
+    "pct_with_answer": 100.0,
+    "pct_yes_no": 0.0,
+    "q_len_median": 24.0,
+    "q_len_mean": 27.7,
+    "a_len_median": 5.0,
+    "a_len_mean": 8.9,
+    "pct_a_le5": 50.1,
+    "pct_a_le15": 87.6,
+    "pct_a_ge40": 2.3,
+    "pct_a_ge80": 0.3,
+    "top_answers": [
+      [
+        "主体暦",
+        12
+      ],
+      [
+        "アメリカ",
+        10
+      ],
+      [
+        "ない",
+        8
+      ],
+      [
+        "金曜日",
+        8
+      ],
+      [
+        "1968年",
+        6
+      ],
+      [
+        "1988年",
+        6
+      ],
+      [
+        "1987年",
+        6
+      ],
+      [
+        "水曜日",
+        6
+      ],
+      [
+        "日本",
+        6
+      ],
+      [
+        "1981年",
+        5
+      ],
+      [
+        "1996年",
+        5
+      ],
+      [
+        "1990年",
+        5
+      ]
+    ],
+    "sample": [
+      {
+        "q": "文字列の連結演算子として使用されるのは何？",
+        "answers": [
+          "&"
+        ],
+        "title": "アンパサンド",
+        "text_len": 113
+      },
+      {
+        "q": "アンパサンドの起源はいつ？",
+        "answers": [
+          "1世紀"
+        ],
+        "title": "アンパサンド",
+        "text_len": 267
+      },
+      {
+        "q": "アンパサンドのルーツはいつ？",
+        "answers": [
+          "ローマ時代"
+        ],
+        "title": "アンパサンド",
+        "text_len": 178
+      },
+      {
+        "q": "「てにをは」の本格的研究が始まったのはいつ？",
+        "answers": [
+          "鎌倉時代末期から室町時代初期"
+        ],
+        "title": "日本語",
+        "text_len": 239
+      },
+      {
+        "q": "自然地理学の研究が行われているのはどこ？",
+        "answers": [
+          "文学部設置の大学"
+        ],
+        "title": "地理学",
+        "text_len": 100
+      },
+      {
+        "q": "「地理学」とは何でしょう？",
+        "answers": [
+          "地表の自然・人文にわたる諸現象を、環境・地域・空間などの概念に基づいて解明しようとする学問"
+        ],
+        "title": "地理学",
+        "text_len": 372
+      },
+      {
+        "q": "2022年4月より、高等学校の必修科目になったのは何？",
+        "answers": [
+          "地理"
+        ],
+        "title": "地理学",
+        "text_len": 174
+      },
+      {
+        "q": "ヴァロワ朝後期の王と異なり、アンリ4世はどこをおもな居住場所とした？",
+        "answers": [
+          "パリ"
+        ],
+        "title": "パリ",
+        "text_len": 202
+      }
+    ],
+    "passage_text_len_median": 170.0,
+    "passage_text_len_p90": 327,
+    "total_examples_dataset": 2377503,
+    "pct_q_len_ge80": 1.6,
+    "pct_identical_q_a": 0.0,
+    "pct_q_endswith_ka": 99.9,
+    "unique_titles_in_sample": 2176,
+    "pct_answer_in_title": 13.6
+  },
+  "usage_recommendations": {
+    "tydi": [
+      "Use primary_task + language==japanese only (secondary/gold passage excludes JA per rules).",
+      "Expect large download if not streaming; prefer Colab streaming filter → cache JA-only jsonl on Drive.",
+      "Keep short minimal answers; drop null-answer / NONE yes_no for answerable SFT.",
+      "YES/NO present — cap like JEMHop comparison.",
+      "Good as extra extractive ODQA; weaker explicit multi-hop than JEMHop."
+    ],
+    "auto_wiki_qa": [
+      "2.37M machine-generated — never use full set on Colab.",
+      "Mechanical subsample: short answers (len<=15 or <=20), question ends with か/？, optional answer-in-passage check via our retrieve filter.",
+      "Diversity: sample by title hash buckets to avoid few articles dominating.",
+      "Use AFTER human-data SFT plateau; high noise risk (synth).",
+      "Best role: volume for always-answer short span habit + corpus filter, not as sole data."
+    ]
+  }
+}

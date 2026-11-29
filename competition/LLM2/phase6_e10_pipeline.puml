@@ -1,0 +1,75 @@
+@startuml phase6_e10_twohop_rebuild_sft
+title phase6 / e10 — Two-hop RAG (corrected)
+skinparam shadowing false
+skinparam activity {
+  BackgroundColor<<hop>> #E8F4FC
+  BackgroundColor<<model>> #FFF3E0
+  BackgroundColor<<merge>> #E8F5E9
+}
+
+|Client|
+start
+:Query (question string);
+
+|Hop1 retriever|
+partition "Hop1 (hybrid)" <<hop>> {
+  fork
+    :BM25 (sparse);
+  fork again
+    :ruri dense;
+  end fork
+  :RRF fusion;
+  :ruri reranker;
+  :contexts1 = top-8 chunks\n{chunk_id, title, text};
+}
+
+|Title model|
+partition "Next-article prediction" <<model>> {
+  :title_prompt =\nquestion + Hop1 titles\n(+ 「」hints from body);
+  :title model\n(Qwen3.5-0.8B LoRA\ntrained on JEMHopQA derivations);
+  :article_name | NONE;
+}
+
+|Hop2 retriever|
+if (article_name is NONE?) then (yes)
+  :contexts2 = empty;
+else (no)
+  partition "Hop2 (same hybrid, query=article_name)" <<hop>> {
+    fork
+      :BM25 (sparse);
+    fork again
+      :ruri dense;
+    end fork
+    :RRF fusion;
+    :ruri reranker;
+    :prefer_title_matches(article_name);
+    :contexts2 = top-8 chunks;
+  }
+endif
+
+|Merge|
+partition "Merge (phase6 knobs)" <<merge>> {
+  :hop2_first=True, hop2_slots=4, total_k=8;
+  :Take ≤4 chunks from contexts2 (front);
+  :Fill from contexts1 (dedupe chunk_id);
+  :final_contexts = exactly 8 chunks;
+}
+
+|Answer model|
+partition "Generation" <<model>> {
+  :answer_prompt(question, final_contexts)\nshort-answer JSON instructions;
+  :answer model\n(Qwen3.5-0.8B LoRA v6\nJEMHop+NIILC+JaQuAD\non this retrieve);
+  :Answer JSON\n{answer, chunk_id};
+}
+stop
+
+legend right
+  |= Correction vs your sketch |
+  | Outputs are **chunks**, not title lists only |
+  | title_prompt includes **Query + titles** |
+  | title model emits **one article name** (or NONE) |
+  | Merge = hop2≤4 then hop1 → **8 chunks total** |
+  | Hop2 query (e10) = article name only |
+endlegend
+
+@enduml

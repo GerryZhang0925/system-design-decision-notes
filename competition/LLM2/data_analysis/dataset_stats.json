@@ -1,0 +1,364 @@
+{
+  "summaries": [
+    {
+      "name": "JEMHopQA_train",
+      "n_examples": 1059,
+      "n_answer_strings": 1059,
+      "q_len_median": 30,
+      "q_len_mean": 32.2,
+      "q_len_p90": 47,
+      "ans_len_median": 4,
+      "ans_len_mean": 4.9,
+      "ans_len_p90": 10,
+      "pct_multi_answer": 0.0,
+      "pct_emptyish": 0.0,
+      "pct_answers_len_le2": 19.3,
+      "pct_answers_len_le5": 72.3,
+      "pct_answers_len_ge40": 0.0,
+      "pct_q_len_ge80": 0.1,
+      "pct_numeric_like_answers": 12.4,
+      "mean_n_answers": 1.0,
+      "type_counts": {
+        "comparison": 667,
+        "compositional": 392
+      },
+      "pct_q_contains_mata_sono_etc": 0.6,
+      "sample_answers": [
+        "あまちゃん",
+        "森田成一",
+        "794年",
+        "NO",
+        "1932年12月13日",
+        "ダイ・ハード",
+        "大阪府",
+        "ドン・シャーリー"
+      ],
+      "sample_questions": [
+        "『仮面ライダー電王』と『あまちゃん』、放送回数が多いのはどちらでしょう？",
+        "清原果耶と森田成一で活動開始が早かったのはどちらですか？",
+        "孝明天皇が生涯過ごした都に以前の都から遷都があった年は？",
+        "『ぼくらが旅に出る理由』と『ボーン・トゥ・ラヴ・ユー』はどちらも小沢健二のシングルですか？",
+        "無名塾の主宰者の誕生日の年月日は？"
+      ]
+    },
+    {
+      "name": "JEMHopQA_dev",
+      "n_examples": 120,
+      "n_answer_strings": 120,
+      "q_len_median": 28.0,
+      "q_len_mean": 30.7,
+      "q_len_p90": 46,
+      "ans_len_median": 3.0,
+      "ans_len_mean": 4.5,
+      "ans_len_p90": 10,
+      "pct_multi_answer": 0.0,
+      "pct_emptyish": 0.0,
+      "pct_answers_len_le2": 21.7,
+      "pct_answers_len_le5": 77.5,
+      "pct_answers_len_ge40": 0.0,
+      "pct_q_len_ge80": 0.8,
+      "pct_numeric_like_answers": 12.5,
+      "mean_n_answers": 1.0,
+      "type_counts": {
+        "comparison": 73,
+        "compositional": 47
+      },
+      "pct_q_contains_mata_sono_etc": 0.8,
+      "sample_answers": [
+        "ファイナルファンタジーXIII",
+        "YES",
+        "カリフォルニア州クパチーノ",
+        "第二次世界大戦",
+        "F・ゲイリー・グレイ",
+        "2021年8月14日",
+        "NO",
+        "NO"
+      ],
+      "sample_questions": [
+        "『ダンガンロンパ 希望の学園と絶望の高校生』と『ファイナルファンタジーXIII』、発売日が早いのはどちらでしょう？",
+        "奥州市と酒田市はどちらも東北地方の都市ですか？",
+        "IPodを製作している企業の本社所在地は？",
+        "東條英機が死没した施設は何という戦争の後に設置されましたか？",
+        "『ワイルド・スピード/スーパーコンボ』の前の話にあたる作品の監督は誰？"
+      ]
+    },
+    {
+      "name": "JSQuAD_train_cap5k",
+      "n_examples": 5000,
+      "n_answer_strings": 5000,
+      "q_len_median": 25.0,
+      "q_len_mean": 28.2,
+      "q_len_p90": 48,
+      "ans_len_median": 5.0,
+      "ans_len_mean": 6.3,
+      "ans_len_p90": 12,
+      "pct_multi_answer": 0.0,
+      "pct_emptyish": 0.0,
+      "pct_answers_len_le2": 12.5,
+      "pct_answers_len_le5": 55.1,
+      "pct_answers_len_ge40": 0.0,
+      "pct_q_len_ge80": 1.0,
+      "pct_numeric_like_answers": 11.3,
+      "mean_n_answers": 1.0,
+      "sample_answers": [
+        "造語",
+        "新造語",
+        "造語",
+        "造語",
+        "造語",
+        "成さない",
+        "造語",
+        "必要性"
+      ],
+      "sample_questions": [
+        "新たに語（単語）を造ることや、既存の語を組み合わせて新たな意味の語を造ること",
+        "新たに造られた語のことを新語または何という？",
+        "たに語（単語）を造ることや、既存の語を組み合わせて新たな意味の語を造ること、また、そうして造られた語を意味する言葉は？",
+        "新たに語を造ることや、既存の語を組み合わせて新たな意味の語を造ることを何という？",
+        "既存の語を組み合わせたりして新しく単語を造ることを何と言う？"
+      ],
+      "top_answer_lens_hist": {
+        "5": 2049,
+        "0": 1995,
+        "10": 698,
+        "15": 258
+      }
+    },
+    {
+      "name": "JSQuAD_valid",
+      "n_examples": 4442,
+      "n_answer_strings": 5839,
+      "q_len_median": 25.0,
+      "q_len_mean": 28.8,
+      "q_len_p90": 49,
+      "ans_len_median": 5,
+      "ans_len_mean": 6.8,
+      "ans_len_p90": 12,
+      "pct_multi_answer": 28.0,
+      "pct_emptyish": 0.0,
+      "pct_answers_len_le2": 10.6,
+      "pct_answers_len_le5": 54.7,
+      "pct_answers_len_ge40": 0.5,
+      "pct_q_len_ge80": 1.1,
+      "pct_numeric_like_answers": 11.7,
+      "mean_n_answers": 1.31,
+      "sample_answers": [
+        "小笠原諸島",
+        "雨季",
+        "東アジアの広範囲",
+        "5月から7月にかけて",
+        "田植えの時期の目安",
+        "出梅（しゅつばい）",
+        "シベリア気団",
+        "シベリアから中国大陸"
+      ],
+      "sample_questions": [
+        "日本で梅雨がないのは北海道とどこか。",
+        "梅雨とは何季の一種か?",
+        "梅雨は、世界的にどのあたりで見られる気象ですか？",
+        "梅雨がみられるのはどの期間？",
+        "入梅は何の目安の時期か？"
+      ],
+      "top_answer_lens_hist": {
+        "5": 2520,
+        "0": 2171,
+        "10": 770,
+        "15": 273,
+        "20": 38,
+        "25": 19,
+        "50": 15,
+        "30": 14,
+        "40": 10,
+        "45": 5,
+        "35": 4
+      }
+    },
+    {
+      "name": "NIILC_all",
+      "n_examples": 993,
+      "n_answer_strings": 1501,
+      "q_len_median": 16,
+      "q_len_mean": 17.2,
+      "q_len_p90": 26,
+      "ans_len_median": 4,
+      "ans_len_mean": 5.6,
+      "ans_len_p90": 10,
+      "pct_multi_answer": 17.2,
+      "pct_emptyish": 0.0,
+      "pct_answers_len_le2": 20.2,
+      "pct_answers_len_le5": 67.2,
+      "pct_answers_len_ge40": 0.5,
+      "pct_q_len_ge80": 0.0,
+      "pct_numeric_like_answers": 3.8,
+      "mean_n_answers": 1.51,
+      "sample_answers": [
+        "4年",
+        "愛知県、岐阜県、三重県、静岡県",
+        "三陸海岸の中部から南部",
+        "ジョン・レノン（ボーカル・ギター）",
+        "非紳士的行為等を行ったとき",
+        "J・K・ローリング",
+        "発がん性のリスクが高まる",
+        "２８ヵ国"
+      ],
+      "sample_questions": [
+        "ワールドカップは何年に一度開催されるの？",
+        "東海地方に含まれる県はどこ？",
+        "リアス式海岸は日本のどこにある？",
+        "ビートルズのメンバーの名前は？",
+        "サッカーのイエローカードはいつ出るの？"
+      ],
+      "top_answer_lens_hist": {
+        "0": 850,
+        "5": 484,
+        "10": 100,
+        "15": 26,
+        "30": 12,
+        "20": 11,
+        "25": 6,
+        "35": 5,
+        "50": 4,
+        "45": 2,
+        "40": 1
+      }
+    },
+    {
+      "name": "JaQuAD_train_cap8k",
+      "n_examples": 8000,
+      "n_answer_strings": 8000,
+      "q_len_median": 29.0,
+      "q_len_mean": 32.0,
+      "q_len_p90": 50,
+      "ans_len_median": 5.0,
+      "ans_len_mean": 6.1,
+      "ans_len_p90": 11,
+      "pct_multi_answer": 0.0,
+      "pct_emptyish": 0.0,
+      "pct_answers_len_le2": 9.7,
+      "pct_answers_len_le5": 57.0,
+      "pct_answers_len_ge40": 0.1,
+      "pct_q_len_ge80": 0.7,
+      "pct_numeric_like_answers": 15.1,
+      "mean_n_answers": 1.0,
+      "sample_answers": [
+        "手塚治虫",
+        "兵庫県宝塚市",
+        "『マアチャンの日記帳』",
+        "『新寶島』がベストセラーとなり",
+        "『鉄腕アトム』",
+        "『アドルフに告ぐ』",
+        "大阪府立北野中学校",
+        "大阪大空襲"
+      ],
+      "sample_questions": [
+        "戦後日本のストーリー漫画の第一人者で、医学博士の一面もある漫画家は誰?",
+        "手塚治虫の出身地はどこになりますか?",
+        "手塚治虫の漫画家としてのデビュー作は何かな?",
+        "1947年に大阪に赤本ブームが起こったのはなぜ?",
+        "日本で一番初めに30分枠のテレビアニメとなった作品名は何?"
+      ],
+      "top_answer_lens_hist": {
+        "5": 3966,
+        "0": 2858,
+        "10": 946,
+        "15": 158,
+        "20": 41,
+        "25": 17,
+        "30": 8,
+        "45": 2,
+        "40": 2,
+        "50": 2
+      }
+    }
+  ],
+  "niilc_multi_detail": {
+    "n_multi": 171,
+    "median_n_answers_when_multi": 3,
+    "example_multi": [
+      {
+        "q": "東海地方に含まれる県はどこ？",
+        "answers": [
+          "愛知県、岐阜県、三重県、静岡県",
+          "愛知県、岐阜県、三重県"
+        ]
+      },
+      {
+        "q": "リアス式海岸は日本のどこにある？",
+        "answers": [
+          "三陸海岸の中部から南部",
+          "房総半島南部",
+          "若狭湾周辺",
+          "紀伊半島東部・南部",
+          "山陰海岸",
+          "宇和海"
+        ]
+      },
+      {
+        "q": "ビートルズのメンバーの名前は？",
+        "answers": [
+          "ジョン・レノン（ボーカル・ギター）",
+          "ポール・マッカートニー（ボーカル・ベース）",
+          "ジョージ・ハリスン（ギター・ボーカル）",
+          "リンゴ・スター（ドラムス・ボーカル）"
+        ]
+      },
+      {
+        "q": "日本国憲法の基本原理とは？",
+        "answers": [
+          "国民主権",
+          "基本的人権の尊重",
+          "平和主義"
+        ]
+      },
+      {
+        "q": "赤道がかかっている国はどこ？",
+        "answers": [
+          "ガボン",
+          "コンゴ共和国",
+          "コンゴ民主共和国",
+          "ケニア",
+          "ウガンダ",
+          "ソマリア"
+        ]
+      }
+    ]
+  },
+  "answer_len_style_buckets": {
+    "JEMHop_train": {
+      "le5": 766,
+      "6_15": 283,
+      "16_40": 10
+    },
+    "NIILC": {
+      "le5": 1009,
+      "6_15": 432,
+      "16_40": 54,
+      "ge41": 6
+    },
+    "JaQuAD_cap8k": {
+      "le5": 4558,
+      "6_15": 3262,
+      "ge41": 6,
+      "16_40": 174
+    },
+    "JSQuAD_valid": {
+      "le5": 3194,
+      "6_15": 2350,
+      "16_40": 268,
+      "ge41": 27
+    }
+  },
+  "jemhop_derivations": {
+    "type_counts_raw": {
+      "comparison": 667,
+      "compositional": 392
+    },
+    "deriv_title_count_median": 2,
+    "deriv_title_count_hist": {
+      "2": 1009,
+      "3": 37,
+      "4": 13
+    },
+    "pct_deriv_ge2": 100.0
+  }
+}
